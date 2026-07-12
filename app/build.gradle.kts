@@ -57,4 +57,8 @@ dependencies {
 
     implementation(platform(libs.androidx.compose.bom))
     implementation("androidx.compose.material:material-icons-extended")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7") // Verifica la versión más reciente
+
+
+
 }

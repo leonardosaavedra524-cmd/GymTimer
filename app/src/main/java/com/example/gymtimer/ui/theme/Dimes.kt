@@ -7,4 +7,6 @@ object Dimens {
     val Medium = 20.dp
     val Large = 28.dp
     val ExtraLarge = 36.dp
+
+    val TimeFieldWidth = 90.dp
 }
