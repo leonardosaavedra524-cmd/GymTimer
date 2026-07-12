@@ -32,3 +32,37 @@ val Typography = Typography(
     )
     */
 )
+
+
+val AppTypographyGym = Typography(
+
+    // Título principal
+    headlineLarge = TextStyle(
+        fontSize = 28.sp,
+        fontWeight = FontWeight.Bold
+    ),
+
+    // Tiempo del cronómetro
+    displayLarge = TextStyle(
+        fontSize = 52.sp,
+        fontWeight = FontWeight.Bold
+    ),
+
+    // Texto "Series"
+    titleLarge = TextStyle(
+        fontSize = 22.sp,
+        fontWeight = FontWeight.SemiBold
+    ),
+
+    // Números (series, repeticiones)
+    headlineMedium = TextStyle(
+        fontSize = 32.sp,
+        fontWeight = FontWeight.Bold
+    ),
+
+    // Texto inferior / botones
+    bodyLarge = TextStyle(
+        fontSize = 16.sp,
+        fontWeight = FontWeight.Medium
+    )
+)
